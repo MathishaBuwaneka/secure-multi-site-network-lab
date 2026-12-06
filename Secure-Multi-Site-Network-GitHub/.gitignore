@@ -1,0 +1,33 @@
+# VM / appliance images and runtime disks
+*.qcow2
+*.img
+*.iso
+*.vmdk
+*.vdi
+*.raw
+*.fd
+
+# Secrets / private keys
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.kdbx
+*.secrets
+.env
+.env.*
+
+# GNS3 runtime logs and volatile state
+**/qemu.log
+**/qemu-img.log
+**/ubridge.log
+**/vpcs.log
+project-files/qemu/
+project-files/images/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
